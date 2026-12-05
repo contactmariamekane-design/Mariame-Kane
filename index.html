@@ -1,131 +1,41 @@
 <!DOCTYPE html>
 <html lang="fr">
 <head>
-  <meta charset="utf-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1">
-  <title>Mariame Kane | Portfolio SIG et données</title>
-  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet">
-  <style>
-    html { scroll-behavior: smooth; }
-    .hero { background: #1f3a4d; color: #fff; padding: 6rem 0; }
-    section { padding: 4rem 0; }
-    .badge-skill { font-size: 0.95rem; margin: 0.2rem; }
-  </style>
-</head>
-<body>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Mariame Kane | SIG, analyse de données, bases de données</title>
+<meta name="description" content="Portfolio de Mariame Kane, étudiante en Master 1 G2M : SIG, analyse de données et bases de données.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,400;0,500;1,400;1,500&family=Jost:wght@300;400&display=swap" rel="stylesheet">
+<style>
+:root{--fond:#F7F3EF;--bande:#EDE6DF;--encre:#2B2623;--taupe:#8B7B70;--trait:#CFC4BA;
+  --serif:"Cormorant Garamond",Georgia,serif;--sans:"Jost","Helvetica Neue",Arial,sans-serif}
+*{box-sizing:border-box;margin:0;padding:0}
+html{scroll-behavior:smooth}
+body{background:var(--fond);color:var(--encre);font:300 1.0625rem/1.75 var(--sans);-webkit-font-smoothing:antialiased}
+a{color:inherit}
+:focus-visible{outline:2px solid var(--encre);outline-offset:4px}
+.page{max-width:1180px;margin:0 auto;padding:0 clamp(1.25rem,4vw,3rem)}
 
-<nav class="navbar navbar-expand-md navbar-dark bg-dark sticky-top">
-  <div class="container">
-    <a class="navbar-brand" href="#accueil">Mariame Kane</a>
-    <button class="navbar-toggler" data-bs-toggle="collapse" data-bs-target="#menu">
-      <span class="navbar-toggler-icon"></span>
-    </button>
-    <div class="collapse navbar-collapse" id="menu">
-      <ul class="navbar-nav ms-auto">
-        <li class="nav-item"><a class="nav-link" href="#parcours">Parcours</a></li>
-        <li class="nav-item"><a class="nav-link" href="#competences">Compétences</a></li>
-        <li class="nav-item"><a class="nav-link" href="#projets">Projets</a></li>
-        <li class="nav-item"><a class="nav-link" href="#contact">Contact</a></li>
-      </ul>
-    </div>
-  </div>
-</nav>
+/* Photos : mets une image avec <img src="..." alt="..."> dans le bloc .photo */
+.photo{position:relative;overflow:hidden;background-color:#E4DBD2;background-image:
+  repeating-radial-gradient(circle at var(--x,30%) var(--y,40%),transparent 0 18px,rgba(43,38,35,.16) 18px 19px),
+  repeating-radial-gradient(circle at var(--x2,78%) var(--y2,72%),transparent 0 32px,rgba(43,38,35,.08) 32px 33px)}
+.photo img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover}
 
-<header class="hero" id="accueil">
-  <div class="container">
-    <h1 class="display-4">Mariame Kane</h1>
-    <p class="lead">Étudiante en Master 1 G2M | SIG, Cartographie, Programmation,Aide à la décision, Analyse de données et Visualisation de données</p>
-    <p> alt="Portrait de Mariame Kane"
-[Je suis à la recherche d'un stage long de 6 mois en Analyse de données et Géomatique]</p>
-    <a href="#projets" class="btn btn-light me-2">Voir mes projets</a>
-    <a href="https://www.linkedin.com/in/mariame-kane/"
-   target="_blank"
-   rel="noopener noreferrer"
-   class="btn btn-outline-light">
-  LinkedIn
-</a>
-</header>
+/* Boutons */
+.bouton{display:inline-block;border:1px solid currentColor;border-radius:999px;padding:.6rem 1.7rem;font-size:.75rem;letter-spacing:.16em;text-transform:uppercase;text-decoration:none;transition:background .2s,color .2s}
+.bouton:hover{background:var(--encre);color:var(--fond);border-color:var(--encre)}
 
-<section id="parcours">
-  <div class="container">
-    <h2 class="mb-4">Parcours</h2>
-    <div class="row g-4">
-      <div class="col-md-6">
-        <div class="card h-100"><div class="card-body">
-          <h5 class="card-title">Master 1 G2M</h5>
-          <h6 class="card-subtitle text-muted mb-2">Paris 8 | 2026-2027</h6>
-          <p class="card-text">[Outils d'analyse multicritère à la décision | Analyse spatial |Shell | Aide à la modélisation : SIG, bases de données,]</p>
-        </div></div>
-      </div>
-      <div class="col-md-6">
-        <div class="card h-100"><div class="card-body">
-          <h5 class="card-title">CPGE Lettres</h5>
-          <h6 class="card-subtitle text-muted mb-2">[Lycée Victor Duruy & Joliot Curie] | [2023-2026]</h6>
-          <p class="card-text">[Grace à ces trois années j'ai acquis rigueur et méthode en lecture de cartes topographiques]</p>
-        </div></div>
-      </div>
-    </div>
-  </div>
-</section>
-
-<section id="competences" class="bg-light">
-  <div class="container">
-    <h2 class="mb-4">Compétences</h2>
-    <h5>SIG et cartographie</h5>
-    <span class="badge bg-primary badge-skill">QGIS</span>
-    <span class="badge bg-primary badge-skill">ArcGIS</span>
-    <span class="badge bg-primary badge-skill">Analyse spatiale</span>
-    <h5 class="mt-3">Bases de données</h5>
-    <span class="badge bg-success badge-skill">PostgreSQL / PostGIS</span>
-    <span class="badge bg-success badge-skill">SQL</span>
-    <h5 class="mt-3">Programmation et données</h5>
-    <span class="badge bg-secondary badge-skill">Python</span>
-    <span class="badge bg-secondary badge-skill">Java</span>
-    <span class="badge bg-secondary badge-skill">Tableur</span>
-  </div>
-</section>
-
-<section id="projets">
-  <div class="container">
-    <h2 class="mb-4">Projets</h2>
-    <div class="row g-4">
-      <div class="col-md-4">
-        <div class="card h-100"><div class="card-body">
-          <h5 class="card-title">Implantation d'une pharmacie à Dax</h5>
-          <p class="card-text">Analyse multicritère sous QGIS (pharmacies, desserte en bus, données INSEE par IRIS) pour identifier les zones les plus favorables.</p>
-          <a href="#" class="btn btn-sm btn-outline-primary">Voir le projet</a>
-        </div></div>
-      </div>
-      <div class="col-md-4">
-        <div class="card h-100"><div class="card-body">
-          <h5 class="card-title">Gestion de l'eau</h5>
-          <p class="card-text">[Objectif, données utilisées, ce que tu as réalisé.]</p>
-          <a href="#" class="btn btn-sm btn-outline-primary">Voir le projet</a>
-        </div></div>
-      </div>
-      <div class="col-md-4">
-        <div class="card h-100"><div class="card-body">
-          <h5 class="card-title">Analyse spatiale avec PostGIS</h5>
-          <p class="card-text">[Requêtes spatiales, base de données construite, résultats.]</p>
-          <a href="#" class="btn btn-sm btn-outline-primary">Voir le projet</a>
-        </div></div>
-      </div>
-    </div>
-  </div>
-</section>
-
-<section id="contact" class="bg-light">
-  <div class="container">
-    <h2 class="mb-4">Contact</h2>
-    <p>E-mail : <a href="mailto:[ton e-mail]">[ton e-mail]</a></p>
-    <p>LinkedIn : <a href="[lien LinkedIn]">[lien LinkedIn]</a></p>
-  </div>
-</section>
-
-<footer class="bg-dark text-white text-center py-3">
-  <small>© 2026 Mariame Kane</small>
-</footer>
-
-<script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
-</body>
-</html>
+/* Ouverture */
+.hero{position:relative;min-height:100svh;color:#fff;display:flex;align-items:flex-end;justify-content:center;text-align:center;
+  background-color:#3b322d;background-image:
+  linear-gradient(0deg,rgba(0,0,0,.5),rgba(0,0,0,0) 55%),
+  repeating-radial-gradient(circle at 20% 60%,transparent 0 24px,rgba(255,255,255,.12) 24px 25px),
+  repeating-radial-gradient(circle at 85% 25%,transparent 0 40px,rgba(255,255,255,.07) 40px 41px);
+  background-size:cover;background-position:center}
+.hero .fond{position:absolute;inset:0;width:100%;height:100%;object-fit:cover}
+.hero .fond+.voile{position:absolute;inset:0;background:linear-gradient(0deg,rgba(0,0,0,.5),rgba(0,0,0,0) 55%)}
+.hero .texte{position:relative;padding:0 1.5rem clamp(3rem,9vh,6rem)}
+.hero h1{font:400 clamp(2.6rem,8vw,6.5rem)/
