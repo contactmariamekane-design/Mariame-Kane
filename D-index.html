@@ -1,0 +1,224 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Mariame Kane | SIG, analyse de données, bases de données</title>
+<meta name="description" content="Portfolio de Mariame Kane, étudiante en Master 1 G2M : SIG, analyse de données et bases de données.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,400;0,500;1,400;1,500&family=Jost:wght@300;400&display=swap" rel="stylesheet">
+<style>
+:root{--fond:#F7F3EF;--bande:#EDE6DF;--encre:#2B2623;--taupe:#8B7B70;--trait:#CFC4BA;
+  --serif:"Cormorant Garamond",Georgia,serif;--sans:"Jost","Helvetica Neue",Arial,sans-serif}
+*{box-sizing:border-box;margin:0;padding:0}
+html{scroll-behavior:smooth}
+body{background:var(--fond);color:var(--encre);font:300 1.0625rem/1.75 var(--sans);-webkit-font-smoothing:antialiased}
+a{color:inherit}
+:focus-visible{outline:2px solid var(--encre);outline-offset:4px}
+.page{max-width:1180px;margin:0 auto;padding:0 clamp(1.25rem,4vw,3rem)}
+
+/* Photos : mets une image avec <img src="..." alt="..."> dans le bloc .photo */
+.photo{position:relative;overflow:hidden;background-color:#E4DBD2;background-image:
+  repeating-radial-gradient(circle at var(--x,30%) var(--y,40%),transparent 0 18px,rgba(43,38,35,.16) 18px 19px),
+  repeating-radial-gradient(circle at var(--x2,78%) var(--y2,72%),transparent 0 32px,rgba(43,38,35,.08) 32px 33px)}
+.photo img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover}
+
+/* Boutons */
+.bouton{display:inline-block;border:1px solid currentColor;border-radius:999px;padding:.6rem 1.7rem;font-size:.75rem;letter-spacing:.16em;text-transform:uppercase;text-decoration:none;transition:background .2s,color .2s}
+.bouton:hover{background:var(--encre);color:var(--fond);border-color:var(--encre)}
+
+/* Ouverture */
+.hero{position:relative;min-height:100svh;color:#fff;display:flex;align-items:flex-end;justify-content:center;text-align:center;
+  background-color:#3b322d;background-image:
+  linear-gradient(0deg,rgba(0,0,0,.5),rgba(0,0,0,0) 55%),
+  repeating-radial-gradient(circle at 20% 60%,transparent 0 24px,rgba(255,255,255,.12) 24px 25px),
+  repeating-radial-gradient(circle at 85% 25%,transparent 0 40px,rgba(255,255,255,.07) 40px 41px);
+  background-size:cover;background-position:center}
+/* Pour une photo : remplace background-image ci-dessus par url("mariame.jpg") ou ajoute <img class="fond" ...> */
+.hero .fond{position:absolute;inset:0;width:100%;height:100%;object-fit:cover}
+.hero .fond+.voile{position:absolute;inset:0;background:linear-gradient(0deg,rgba(0,0,0,.5),rgba(0,0,0,0) 55%)}
+.hero .texte{position:relative;padding:0 1.5rem clamp(3rem,9vh,6rem)}
+.hero h1{font:400 clamp(2.6rem,8vw,6.5rem)/1.02 var(--serif);letter-spacing:.01em}
+.hero p{font:italic 400 clamp(1.15rem,2.2vw,1.6rem)/1.4 var(--serif);margin-top:.75rem;opacity:.92}
+
+.haut{position:absolute;top:0;left:0;right:0;z-index:5;color:#fff;font-size:.78rem;letter-spacing:.18em;text-transform:uppercase}
+.haut .page{display:flex;justify-content:space-between;align-items:center;padding-top:1.5rem;padding-bottom:1.5rem;gap:1rem}
+.haut a{text-decoration:none;margin-right:1.75rem}
+.haut a:last-child{margin-right:0}
+.haut a:hover{text-decoration:underline;text-underline-offset:6px}
+.haut .nom{font:italic 400 1.6rem/1 var(--serif);letter-spacing:0;text-transform:none;margin:0}
+
+.bandeau{text-align:center;padding:1.25rem 1.5rem;border-bottom:1px solid var(--trait);font:italic 400 1.15rem/1.4 var(--serif);color:var(--taupe)}
+
+/* Sections */
+section{padding:clamp(4rem,9vw,8rem) 0}
+h2{font:italic 400 clamp(2rem,4vw,3.1rem)/1.15 var(--serif)}
+h3{font:400 1.7rem/1.2 var(--serif)}
+
+.apropos .page{display:grid;grid-template-columns:1fr 1fr;gap:clamp(2rem,6vw,6rem);align-items:center}
+.duo{position:relative;height:clamp(22rem,42vw,34rem)}
+.duo .photo{position:absolute;border:1px solid var(--taupe)}
+.duo .a{left:0;top:0;width:58%;height:78%}
+.duo .b{right:0;bottom:0;width:58%;height:78%}
+.apropos .mots{list-style:none;font-size:.78rem;letter-spacing:.18em;text-transform:uppercase;margin:1.5rem 0 2rem;color:var(--taupe)}
+.apropos p{max-width:42ch}
+.apropos .bouton{margin-top:2rem}
+
+.projets{text-align:center}
+.grille{display:grid;grid-template-columns:repeat(3,1fr);gap:clamp(1rem,2.5vw,2rem);margin-top:clamp(2.5rem,5vw,4rem);text-align:left}
+.carte .photo{aspect-ratio:4/5;margin-bottom:1.25rem}
+.carte .outils{font-size:.85rem;color:var(--taupe);margin:.25rem 0 .75rem}
+.carte p{font-size:1rem;line-height:1.65}
+.carte .bouton{margin-top:1.25rem}
+
+.bande{background:var(--bande)}
+.deux{display:grid;grid-template-columns:1fr 1fr;gap:clamp(2rem,6vw,6rem)}
+.entree{padding:1.25rem 0;border-top:1px solid var(--trait)}
+.entree:first-of-type{border-top:0;padding-top:1.5rem}
+.date{font-size:.78rem;letter-spacing:.16em;text-transform:uppercase;color:var(--taupe)}
+.entree h3{margin:.2rem 0}
+.comp h3{font:italic 400 1.5rem/1.2 var(--serif);margin:1.75rem 0 .5rem}
+.comp ul{list-style:none}
+.comp li{display:inline-block;margin:.3rem .5rem .3rem 0;padding:.2rem 1rem;border:1px solid var(--trait);border-radius:999px;font-size:.95rem}
+
+.contact{text-align:center}
+.contact .mail{display:inline-block;margin:1.75rem 0 2rem;font:italic 400 clamp(1.6rem,4.5vw,3.2rem)/1.2 var(--serif);text-decoration:none;border-bottom:1px solid var(--encre);word-break:break-word}
+.contact .mail:hover{color:var(--taupe);border-color:var(--taupe)}
+.contact .reseaux{display:flex;gap:.75rem;justify-content:center;flex-wrap:wrap}
+footer{text-align:center;padding:2rem 1.5rem 3rem;color:var(--taupe);font-size:.8rem;letter-spacing:.14em;border-top:1px solid var(--trait)}
+
+@media (prefers-reduced-motion:no-preference){
+  .hero .texte{animation:monte 1.2s cubic-bezier(.2,.7,.2,1) both}
+  @keyframes monte{from{opacity:0;transform:translateY(1.2rem)}to{opacity:1;transform:none}}
+}
+@media (max-width:860px){
+  .haut .page{flex-direction:column;gap:.75rem}
+  .haut a{margin-right:1rem}
+  .apropos .page,.deux,.grille{grid-template-columns:1fr}
+  .duo{order:2}
+}
+</style>
+</head>
+<body>
+
+<header class="haut">
+  <div class="page">
+    <nav aria-label="Navigation">
+      <a href="#apropos">À propos</a><a href="#projets">Projets</a>
+    </nav>
+    <a class="nom" href="#haut">Mariame Kane</a>
+    <nav aria-label="Navigation">
+      <a href="#parcours">Parcours</a><a href="#contact">Contact</a>
+    </nav>
+  </div>
+</header>
+
+<main id="haut">
+
+  <div class="hero">
+    <!-- Photo d'ouverture : décommente la ligne ci-dessous et mets ton fichier -->
+    <!-- <img class="fond" src="ouverture.jpg" alt="Carte ou portrait de Mariame Kane"><div class="voile"></div> -->
+    <div class="texte">
+      <h1>Géomatique et données</h1>
+      <p>Cartes, bases de données et analyse spatiale</p>
+    </div>
+  </div>
+
+  <div class="bandeau">Étudiante en Master 1 G2M, Paris. [À la recherche d'un stage de ... mois à partir de ...]</div>
+
+  <section class="apropos" id="apropos">
+    <div class="page">
+      <div class="duo" aria-hidden="true">
+        <div class="photo a" style="--x:30%;--y:35%"></div>
+        <div class="photo b" style="--x:70%;--y:65%;--x2:20%;--y2:30%"></div>
+      </div>
+      <div>
+        <h2>Des cartes qui aident à décider</h2>
+        <ul class="mots"><li>SIG</li><li>Analyse de données</li><li>Bases de données</li></ul>
+        <p>[Deux ou trois phrases sur toi : ce qui t'a menée à la géomatique, ce que tu aimes faire, ce que tu cherches.]</p>
+        <a class="bouton" href="#projets">Voir les projets</a>
+      </div>
+    </div>
+  </section>
+
+  <section class="projets bande" id="projets">
+    <div class="page">
+      <h2>Projets</h2>
+      <div class="grille">
+
+        <article class="carte">
+          <!-- <div class="photo"><img src="dax.png" alt="Carte des zones favorables à Dax"></div> -->
+          <div class="photo" aria-hidden="true" style="--x:35%;--y:45%"></div>
+          <h3>Pharmacie à Dax</h3>
+          <p class="outils">QGIS, OpenStreetMap, GTFS, INSEE</p>
+          <p>Analyse multicritère pour repérer les quartiers les plus favorables : pharmacies existantes, desserte en bus, population par âge et niveau de vie par IRIS.</p>
+          <a class="bouton" href="#">Voir le projet</a>
+        </article>
+
+        <article class="carte">
+          <div class="photo" aria-hidden="true" style="--x:70%;--y:30%;--x2:20%;--y2:80%"></div>
+          <h3>Gestion de l'eau</h3>
+          <p class="outils">[Outils utilisés]</p>
+          <p>[Objectif du projet, données utilisées, ce que tu as réalisé.]</p>
+          <a class="bouton" href="#">Voir le projet</a>
+        </article>
+
+        <article class="carte">
+          <div class="photo" aria-hidden="true" style="--x:50%;--y:70%;--x2:15%;--y2:20%"></div>
+          <h3>Analyse spatiale PostGIS</h3>
+          <p class="outils">PostgreSQL, PostGIS, SQL</p>
+          <p>[Base de données construite, requêtes spatiales réalisées, résultats obtenus.]</p>
+          <a class="bouton" href="#">Voir le projet</a>
+        </article>
+
+      </div>
+    </div>
+  </section>
+
+  <section id="parcours">
+    <div class="page deux">
+      <div>
+        <h2>Parcours</h2>
+        <div style="margin-top:2rem">
+          <div class="entree">
+            <div class="date">2026 à aujourd'hui</div>
+            <h3>Master 1 G2M, Paris 8</h3>
+            <p>[Enseignements principaux : SIG, bases de données, algorithmique, analyse de données.]</p>
+          </div>
+          <div class="entree">
+            <div class="date">[années]</div>
+            <h3>Classes préparatoires</h3>
+            <p>[Établissement. Ce que cette formation t'a apporté : rigueur, méthode, mathématiques.]</p>
+          </div>
+        </div>
+      </div>
+      <div class="comp">
+        <h2>Compétences</h2>
+        <h3>SIG et cartographie</h3>
+        <ul><li>QGIS</li><li>ArcGIS</li><li>Analyse spatiale</li><li>Analyse multicritère</li></ul>
+        <h3>Bases de données</h3>
+        <ul><li>PostgreSQL</li><li>PostGIS</li><li>SQL</li></ul>
+        <h3>Programmation</h3>
+        <ul><li>Python</li><li>Java</li><li>Tableur</li></ul>
+      </div>
+    </div>
+  </section>
+
+  <section class="contact bande" id="contact">
+    <div class="page">
+      <h2>Parlons de votre projet</h2>
+      <a class="mail" href="mailto:[ton e-mail]">[ton e-mail]</a>
+      <div class="reseaux">
+        <a class="bouton" href="[lien LinkedIn]">LinkedIn</a>
+        <a class="bouton" href="[lien GitHub]">GitHub</a>
+        <a class="bouton" href="[lien vers ton CV en PDF]">Mon CV</a>
+      </div>
+    </div>
+  </section>
+
+</main>
+
+<footer>© 2026 Mariame Kane</footer>
+</body>
+</html>
