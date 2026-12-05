@@ -34,11 +34,16 @@
 <header class="hero" id="accueil">
   <div class="container">
     <h1 class="display-4">Mariame Kane</h1>
-    <p class="lead">Étudiante en Master 1 G2M | SIG, Cartographie, Programmation, Aide à la décision, Analyse de données et Visualisation de données</p>
-    <p>[Une ou deux phrases : Je suis à la recherche d'un stage long de 6 mois en Analyse de données et Géomatique]</p>
+    <p class="lead">Étudiante en Master 1 G2M | SIG, Cartographie, Programmation,Aide à la décision, Analyse de données et Visualisation de données</p>
+    <p> alt="Portrait de Mariame Kane"
+[Je suis à la recherche d'un stage long de 6 mois en Analyse de données et Géomatique]</p>
     <a href="#projets" class="btn btn-light me-2">Voir mes projets</a>
-    <a href="[www.linkedin.com/in/mariame-kane]" class="btn btn-outline-light">LinkedIN</a>
-  </div>
+    <a href="https://www.linkedin.com/in/mariame-kane/"
+   target="_blank"
+   rel="noopener noreferrer"
+   class="btn btn-outline-light">
+  LinkedIn
+</a>
 </header>
 
 <section id="parcours">
