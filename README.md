@@ -1,2 +1,5 @@
 # Mariame-Kane
-Portfolio SIG | Analyse de données | Base de données 
+Le document de vous utilisez est un site web en HTML 
+utilisant de la technologie Vue.JS. 
+Le Vue.JS a pour but d'améliorer l'interactivité de mon 
+portfolio personnel. 
