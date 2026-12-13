@@ -73,6 +73,9 @@ h3{font:400 1.7rem/1.2 var(--serif)}
 .StoryTeliing .mots{list-style:none;font-size:.78rem;letter-spacing:.18em;text-transform:uppercase;margin:1.5rem 0 2rem;color:var(--taupe)}
 .StoryTelling p{max-width:42ch}
 
+.portrait {position: relative; width: 100%; max-width: 420px; aspect-ratio: 4 / 5;overflow: hidden; border: 1px solid rgba(43, 38, 35, .3); background-color: #E4DBD2; /* couleur visible pendant le chargement */}
+.portrait img {position: absolute;inset: 0; width: 100%; height: 100%; object-fit: cover; object-position: center top;}
+
 .projets{text-align:center}
 .grille{display:grid;grid-template-columns:repeat(3,1fr);gap:clamp(1rem,2.5vw,2rem);margin-top:clamp(2.5rem,5vw,4rem);text-align:left}
 .carte .photo{aspect-ratio:4/5;margin-bottom:1.25rem}
