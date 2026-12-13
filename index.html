@@ -36,37 +36,18 @@ a{color:inherit}
   repeating-radial-gradient(circle at 85% 25%,transparent 0 40px,rgba(255,255,255,.07) 40px 41px);
   background-size:cover;background-position:center}
 
-  .StoryTelling {
-  position: relative;
-  min-height: 100svh;          /* même hauteur que .hero */
-  display: flex;
-  align-items: center;         /* centre le contenu verticalement */
-  color: #fff;
-  overflow: hidden;
-}
-.StoryTelling .fond {
-  position: absolute;
-  inset: 0;
-  width: 100%;
-  height: 100%;
-  object-fit: cover;
-}
-.StoryTelling .voile {
-  position: absolute;
-  inset: 0;
-  background: rgba(0, 0, 0, .4);
-}
-.StoryTelling .page {
-  position: relative;
-  z-index: 1;                  /* texte au-dessus de l'image et du voile */
-  width: 100%;                 /* sinon le conteneur flex se rétrécit */
-}
+  
 
 .hero .fond{position:absolute;inset:0;width:100%;height:100%;object-fit:cover}
 .hero .fond+.voile{position:absolute;inset:0;background:linear-gradient(0deg,rgba(0,0,0,.5),rgba(0,0,0,0) 55%)}
 .hero .texte{position:relative;padding:0 1.5rem clamp(3rem,9vh,6rem)}
 .hero h1{font:400 clamp(2.6rem,8vw,6.5rem)/1.02 var(--serif);letter-spacing:.01em}
 .hero p{font:italic 400 clamp(1.15rem,2.2vw,1.6rem)/1.4 var(--serif);margin-top:.75rem;opacity:.92}
+
+.StoryTelling {position: relative; min-height: 100svh; display: flex; align-items: center; color: #fff; overflow: hidden;}
+.StoryTelling .fond {position: absolute; inset: 0; width: 100%; height: 100%; object-fit: cover;}
+.StoryTelling .voile { position: absolute;inset: 0;background: rgba(0, 0, 0, .4);}
+.StoryTelling .page {position: relative; z-index: 1; width: 100%; }
 
 .haut{position:absolute;top:0;left:0;right:0;z-index:5;color:#fff;font-size:.78rem;letter-spacing:.18em;text-transform:uppercase}
 .haut .page{display:flex;justify-content:space-between;align-items:center;padding-top:1.5rem;padding-bottom:1.5rem;gap:1rem}
