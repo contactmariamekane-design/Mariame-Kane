@@ -36,6 +36,32 @@ a{color:inherit}
   repeating-radial-gradient(circle at 85% 25%,transparent 0 40px,rgba(255,255,255,.07) 40px 41px);
   background-size:cover;background-position:center}
 
+  .StoryTelling {
+  position: relative;
+  min-height: 100svh;          /* même hauteur que .hero */
+  display: flex;
+  align-items: center;         /* centre le contenu verticalement */
+  color: #fff;
+  overflow: hidden;
+}
+.StoryTelling .fond {
+  position: absolute;
+  inset: 0;
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+}
+.StoryTelling .voile {
+  position: absolute;
+  inset: 0;
+  background: rgba(0, 0, 0, .4);
+}
+.StoryTelling .page {
+  position: relative;
+  z-index: 1;                  /* texte au-dessus de l'image et du voile */
+  width: 100%;                 /* sinon le conteneur flex se rétrécit */
+}
+
 .hero .fond{position:absolute;inset:0;width:100%;height:100%;object-fit:cover}
 .hero .fond+.voile{position:absolute;inset:0;background:linear-gradient(0deg,rgba(0,0,0,.5),rgba(0,0,0,0) 55%)}
 .hero .texte{position:relative;padding:0 1.5rem clamp(3rem,9vh,6rem)}
